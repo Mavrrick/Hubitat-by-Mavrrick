@@ -48,6 +48,10 @@ def cloudCT(value, level, transitionTime){
 
 @Field static String APIKey = null
 
+void refreshAPIKey() {
+    APIKey = parent.apiKeyRetrieve()
+}
+
 def apiKeyRetrieve() {
     if (APIKey == null) {
         APIKey = parent.apiKeyRetrieve()
