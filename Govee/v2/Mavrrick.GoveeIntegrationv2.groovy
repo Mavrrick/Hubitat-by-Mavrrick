@@ -676,7 +676,7 @@ def sceneExtract2() {
             } else {
                 paragraph "<b>Please add a Email and Password to Obtain your 2fa code and obtain Govee Home Token</b>"
             }
-            paragraph "To clear token clear Email address and password and then click button below to clear token"
+            paragraph "To clear the token obtained from the Govee Home user id/password click button below. This does not clear your API Token provided on the main page of this app."
             input "goveeHomeTokenClear" , "button",  title: "Click here to reset Govee Home token"
         }
     }
@@ -737,7 +737,7 @@ def installed() {
 }
 
 def updated() {
-    log.debug "Updated with settings: ${settings}"
+    logger("updated(): Updated with settings: ${settings}", 'trace')                                   
     List childDNI = getChildDevices().deviceNetworkId
     if (childDNI.contains("Govee_v2_Device_Manager") == false) {
         logger("goveeDevAdd()  configuring Govee v2 Device Manager", 'info')
