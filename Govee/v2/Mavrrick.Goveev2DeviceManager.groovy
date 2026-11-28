@@ -616,9 +616,8 @@ def apiKeyUpdate(APIKey) {
         child = getChildDevices()
         child.each {
             if (debugLog) {log.debug ("apiKeyUpdate(): submit update api key to child devices.")}
-			it.APIKey = null
-            it.apiKeyRetrieve()
-        }
+            it.refreshAPIKey()
+		}
     }
 }
 
