@@ -25,6 +25,7 @@ definition(
     iconUrl: 'https://lh4.googleusercontent.com/-1dmLp--W0OE/AAAAAAAAAAI/AAAAAAAAEYU/BRuIXPPiOmI/s0-c-k-no-ns/photo.jpg',
     iconX2Url: 'https://lh4.googleusercontent.com/-1dmLp--W0OE/AAAAAAAAAAI/AAAAAAAAEYU/BRuIXPPiOmI/s0-c-k-no-ns/photo.jpg',
     iconX3Url: 'https://lh4.googleusercontent.com/-1dmLp--W0OE/AAAAAAAAAAI/AAAAAAAAEYU/BRuIXPPiOmI/s0-c-k-no-ns/photo.jpg',
+    menu: "Integrations", // Valid values are “Integrations”, “Automations”, and “Apps”
     singleThreaded: false,
     singleInstance: true)
 
@@ -90,6 +91,10 @@ def mainPage() {
         section('') {            
             href 'setup', title: 'Ollama Setup Menu' 
             href 'deviceSelection', title: 'Device selection for use with Ollama' 
+            
+//            paragraph 'Please enter your Ollama server local network IP address and port. It should look something like 192.168.1.125:11434'
+//            input(name: 'serverIP', type: 'string', required:false, description: 'Please enter the IP and port of your server.', multiple:false, submitOnchange: true,)
+
 
         }
 
@@ -1220,9 +1225,3 @@ String initializeAPIEndpoint() {
     }
     return state.accessToken
 }
-
-
-    
-    
-    
-    
