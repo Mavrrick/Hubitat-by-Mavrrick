@@ -933,19 +933,19 @@ def lanAPIPost(data) {
 
             // Update hue, saturation, and level only if changed
             if (hsv[0] != currentHue) {
-                sendEvent(name: "hue", value: hsv[0])
+                sendEvent(name: "hue", value: hsv[0].round())
             } else if (debugLog) {
                 if (debugLog) log.info("lanAPIPost: Color Hue has not changed. Ignoring")
             }
 
             if (hsv[1] != currentSaturation) {
-                sendEvent(name: "saturation", value: hsv[1])
+                sendEvent(name: "saturation", value: hsv[1].round())
             } else if (debugLog) {
                 if (debugLog) log.info("lanAPIPost: Color Saturation has not changed. Ignoring")
             }
 
             if (hsv[2] != currentLevel) {
-                sendEvent(name: "level", value: hsv[2])
+                sendEvent(name: "level", value: hsv[2].round())
             } else if (debugLog) {
                 if (debugLog) log.info("lanAPIPost: Brightness has not changed. Ignoring")
             }
