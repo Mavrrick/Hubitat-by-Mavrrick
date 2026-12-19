@@ -722,5 +722,4 @@ private def settingsCleanup(){
         app.removeSetting(it)
     }
     
-}    
-
+}
