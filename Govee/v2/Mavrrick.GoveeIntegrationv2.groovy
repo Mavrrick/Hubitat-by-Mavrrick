@@ -1240,6 +1240,11 @@ def goveeDevAdd() { // AI Enhanced code for Govee Device add process
 
         // Humidifier Devices
         [
+            condition: { dev -> dev.type == "devices.types.humidifier" && dev.sku == "H7143" },
+            driver: "Govee v2 Warm Mist Humidifier Driver",
+            helper: "addMQTTDeviceHelper"
+        ],
+        [
             condition: { dev -> dev.type == "devices.types.humidifier" },
             driver: "Govee v2 Humidifier Driver",
             helper: "addMQTTDeviceHelper"
