@@ -123,6 +123,16 @@
       "betaVersion": "2.3.0"
     },
     {
+      "id": "e4ef7001-893e-4960-a00f-40a71ac0825d",
+      "name": "Govee v2 H7129 Air Purifier",
+      "namespace": "Mavrrick",
+      "location": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2H7129AirPurifier.groovy",
+      "betaLocation": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/beta/Govee/v2/Mavrrick.Goveev2H7129AirPurifier.groovy",
+      "required": false,
+      "version": "2.3.0",
+      "betaVersion": "2.3.0"
+    },
+    {
       "id": "ff35a8e6-d5a4-4cee-9456-f27c32459336",
       "name": "Govee v2 H712C Air Purifier",
       "namespace": "Mavrrick",
@@ -315,6 +325,16 @@
     {
       "id": "26a68cdd-041e-4418-8f18-8467dc9f36f0",
       "name": "Govee v2 Humidifier Driver",
+      "namespace": "Mavrrick",
+      "location": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2HumidifierDriver.groovy",
+      "betaLocation": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/beta/Govee/v2/Mavrrick.Goveev2HumidifierDriver.groovy",
+      "required": false,
+      "version": "2.3.0",
+      "betaVersion": "2.3.0"
+    },
+    {
+      "id": "a80d0b74-ef11-466f-9646-ac2de4b2cb76",
+      "name": "Govee v2 Warm Mist Humidifier Driver",
       "namespace": "Mavrrick",
       "location": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2HumidifierDriver.groovy",
       "betaLocation": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/beta/Govee/v2/Mavrrick.Goveev2HumidifierDriver.groovy",
